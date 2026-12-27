@@ -8,13 +8,14 @@ The voices run on your Mac: nothing you read is sent anywhere.
 
 ## Install
 
-1. Open the downloaded file and drag **zejj42 TTS** into **Applications**.
-2. Open zejj42 TTS. macOS will say it could not verify the app. Open **System Settings → Privacy & Security**,
-   scroll down, and click **Open Anyway**.
-3. Follow the setup. It downloads a voice once (about 420 MB) and asks for Accessibility access, which it
-   needs to read the text you select.
+With [Homebrew](https://brew.sh):
 
-After an update, macOS may ask for Accessibility access again.
+    brew install zejj42/tap/zejj42-tts
+
+Or by hand: open the downloaded file and drag **zejj42 TTS** into **Applications**.
+
+Then open zejj42 TTS and follow the setup. It downloads a voice once (about 420 MB) and asks for Accessibility
+access, which it needs to read the text you select.
 
 ## Notice
 
